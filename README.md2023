@@ -18,4 +18,4 @@ class MicrochipSuperApp:
 # Inisialisasi Aplikasi di Lingkungan Android Mars
 app = MicrochipSuperApp()
 app.run_ai_task()
-yazid.com 
+yazid.com yazid1338
